@@ -62,6 +62,19 @@ If everything is set up correctly, you should see your new app running in the An
 
 This is one way to run your app — you can also build it directly from Android Studio or Xcode.
 
+## About this demo
+
+This project demonstrates a standalone React Native CLI application using `react-native-maps` for native map rendering. The map uses a custom Yosemite Crew-inspired theme instead of Google Maps or Mapbox default styling, and clinic pins use custom pill-style markers showing a clinic speciality and rating.
+
+Location permission is handled gracefully: the app checks permission and falls back to the default San Francisco city center when permission is denied or unavailable. The clinic list still updates by visible map region, and the app remains stable with no crash.
+
+The app implements:
+- full-screen native map with custom theme and custom pin design
+- a draggable bottom sheet with collapsed/expanded snap points
+- region-aware filtering of both map pins and clinic cards
+- a top search bar that filters map pins and sheet cards simultaneously
+- clinic detail navigation with name, speciality, address, hours, rating, distance, and a Book Appointment button
+
 ## Step 3: Modify your app
 
 Now that you have successfully run the app, let's make changes!
